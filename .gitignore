@@ -1,0 +1,7 @@
+dataset/
+runs/
+push_to_github.sh
+__pycache__/
+*.pyc
+logs/
+slurm-*.out
